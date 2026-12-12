@@ -1,0 +1,16 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python (training/)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated training artifacts (regenerate with the scripts in training/)
+txn_dataset.json
+txn_model.json
